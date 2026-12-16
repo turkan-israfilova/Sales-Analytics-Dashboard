@@ -38,6 +38,8 @@ The interactive dashboard includes:
 
 ## Repository Structure
 
+
+```text
 Sales-Analytics-Dashboard/
 ├── documentation/
 │   └── project_documentation.docx
@@ -45,6 +47,9 @@ Sales-Analytics-Dashboard/
 │   ├── sales_dashboard_1.png
 │   └── sales_dashboard_2.png
 └── README.md
+```
+
+
 
 ## How to Use
 Download the Excel workbook from the `dashboard` folder and open it in Microsoft Excel to explore the interactive dashboard, Pivot Tables, Slicers, and Timeline.
