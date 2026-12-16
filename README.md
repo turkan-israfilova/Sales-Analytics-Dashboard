@@ -49,6 +49,22 @@ Sales-Analytics-Dashboard/
 └── README.md
 ```
 
+## Raw Data
+
+The original source data was provided in multiple Excel files.
+
+These files were combined and transformed using Power Query before being used for data analysis and dashboard development.
+
+Due to the large file size (approximately 515 MB), the original raw data archive is not included in this GitHub repository.
+
+## Data Preparation
+
+- Combined multiple Excel source files using Power Query.
+- Filtered the dataset to include the required product category.
+- Changed data types and created a Date column.
+- Created an Amount column by multiplying Quantity by Price.
+- Loaded the transformed data into the Excel Data Model for further analysis.
+
 
 
 ## How to Use
