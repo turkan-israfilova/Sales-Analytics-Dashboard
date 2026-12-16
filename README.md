@@ -55,7 +55,7 @@ The original source data was provided in multiple Excel files.
 
 These files were combined and transformed using Power Query before being used for data analysis and dashboard development.
 
-Due to the large file size (approximately 515 MB), the original raw data archive is not included in this GitHub repository.
+The original raw data archive (approximately 515 MB) is available via Google Drive. See the download link in the Project Files section.
 
 ## Data Preparation
 
@@ -75,11 +75,12 @@ Download the Excel workbook from the `dashboard` folder and open it in Microsoft
 - Training Program: Data Analytics
 - Institution: Handex
 - Year: 2022
-## Interactive Dashboard
 
-The Excel dashboard is available through Google Drive:
+## Project Files
 
-[View Sales Analytics Dashboard](https://docs.google.com/spreadsheets/d/1Uxgy8Cdev0sjMg3IxyzXyHURySKH4KUI/edit?usp=sharing)
+- [View Interactive Sales Dashboard](https://docs.google.com/spreadsheets/d/1Uxgy8Cdev0sjMg3IxyzXyHURySKH4KUI/edit?usp=sharing)
+- [Download Original Raw Data (ZIP)](https://drive.google.com/file/d/16TQVtCwYldZqD3P-AJJQ2gKWL8vdANkW/view?usp=sharing)
+
 
 ## Dashboard Preview
 
